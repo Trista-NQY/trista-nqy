@@ -21,7 +21,11 @@ I'm a student, intermediate website developer, and learning multiple languages l
 - [MirrorSea Wikidot Site](https://worldofmirrorsea-interactive.wikidot.com/main-page)  
 - [MirrorSea Fandom Site](https://worldofmirrorsea.fandom.com/wiki/%E9%95%9C%E6%B5%B7_Wiki)  
 - [Bilibili account #1](https://space.bilibili.com/3690991712209394)  
-- [Bilibili account #2](https://space.bilibili.com/1437519403)  
+- [Bilibili account #2](https://space.bilibili.com/1437519403)
+
+**Links to find me:**
+
+- [ArtFight](https://artfight.net/~Trista_NQY)
 
 <!--
 **Trista-NQY/trista-nqy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
