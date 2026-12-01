@@ -26,6 +26,8 @@ I'm a student, intermediate website developer, and learning multiple languages l
 **Links to find me:**
 
 - [ArtFight](https://artfight.net/~Trista_NQY)
+- [Unvale](https://unvale.io/CanApuffHaveDreams)
+- [Alt Artfight](https://artattack.art/users/trista_nqy)
 
 <!--
 **Trista-NQY/trista-nqy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
